@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f9fbff">
+  <title>XV da Tiffany</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Convite fechado: abre em duas metades após 1,5s -->
+  <div id="opening" class="opening" aria-label="Abrindo o convite">
+    <div class="opening-card" aria-hidden="true">
+      <div class="card-half card-left"></div>
+      <div class="card-half card-right"></div>
+      <div class="opening-glow"></div>
+    </div>
+  </div>
+
+  <main id="site" class="site" aria-hidden="true">
+    <div class="wash wash-1"></div>
+    <div class="wash wash-2"></div>
+
+    <img class="flower flower-top-left" src="flores.png" alt="" aria-hidden="true">
+    <img class="flower flower-bottom-right" src="flores.png" alt="" aria-hidden="true">
+
+    <section class="hero">
+      <div class="gold-frame">
+        <p class="eyebrow">VOCÊ ESTÁ CONVIDADO<br>PARA MINHA FESTA DE</p>
+        <div class="fifteen">15</div>
+        <div class="anos">Anos</div>
+        <p class="message">Um novo capítulo da minha história está prestes<br class="desktop"> a começar e você faz parte desse sonho!</p>
+        <h1>Tiffany</h1>
+      </div>
+      <div class="gold-divider"><span>♡</span></div>
+    </section>
+
+    <section class="date-section" aria-label="Data e horário">
+      <div class="date-line">
+        <div class="side-date">
+          <span>Outubro</span>
+        </div>
+
+        <div class="day">
+          <svg class="saturday-arc" viewBox="0 0 240 100" aria-hidden="true">
+            <defs>
+              <path id="saturdayPath" d="M 35,82 Q 120,5 205,82"></path>
+            </defs>
+            <text>
+              <textPath href="#saturdayPath" startOffset="50%" text-anchor="middle">Sábado</textPath>
+            </text>
+          </svg>
+
+          <strong>10</strong>
+          <div class="year">2026</div>
+        </div>
+
+        <div class="side-date">
+          <span>21:00</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider second"><span>♡</span></div>
+
+    <section class="actions">
+      <a class="action" id="confirmar" target="_blank" rel="noopener noreferrer">
+        <div class="icon check">✓</div>
+        <h2>Confirmar<br>Presença</h2>
+        <p>Clique acima para confirmar presença</p>
+      </a>
+
+      <a class="action" id="localizacao" href="#local" aria-label="Localização do evento">
+        <div class="icon pin">⌖</div>
+        <h2>Localização<br>do evento</h2>
+        <p>Clique acima para ver o local do evento</p>
+      </a>
+    </section>
+
+    <p class="deadline">Confirme sua presença até <strong>10/09/2026</strong></p>
+
+    <section id="rodape" class="location-note">
+      <span>♡</span>
+      <footer>Com carinho, Tiffany</footer>
+    </section>
+    
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
